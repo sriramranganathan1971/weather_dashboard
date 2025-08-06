@@ -1,0 +1,92 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400&display=swap');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* Core System Colors */
+    --color-background: #f8f9fa; /* gray-50 */
+    --color-foreground: #262626; /* gray-800 */
+    --color-border: #f0f0f0; /* gray-200 */
+    --color-input: #ffffff; /* white */
+    --color-ring: #1890ff; /* blue-500 */
+    
+    /* Card & Surface Colors */
+    --color-card: #ffffff; /* white */
+    --color-card-foreground: #262626; /* gray-800 */
+    --color-popover: #ffffff; /* white */
+    --color-popover-foreground: #262626; /* gray-800 */
+    
+    /* Muted Colors */
+    --color-muted: #f8f9fa; /* gray-50 */
+    --color-muted-foreground: #8c8c8c; /* gray-500 */
+    
+    /* Primary Colors */
+    --color-primary: #1890ff; /* blue-500 */
+    --color-primary-foreground: #ffffff; /* white */
+    
+    /* Secondary Colors */
+    --color-secondary: #40a9ff; /* blue-400 */
+    --color-secondary-foreground: #ffffff; /* white */
+    
+    /* Accent Colors */
+    --color-accent: #ff7875; /* red-400 */
+    --color-accent-foreground: #ffffff; /* white */
+    
+    /* Status Colors */
+    --color-success: #52c41a; /* green-500 */
+    --color-success-foreground: #ffffff; /* white */
+    
+    --color-warning: #faad14; /* yellow-500 */
+    --color-warning-foreground: #262626; /* gray-800 */
+    
+    --color-error: #ff4d4f; /* red-500 */
+    --color-error-foreground: #ffffff; /* white */
+    
+    --color-destructive: #ff4d4f; /* red-500 */
+    --color-destructive-foreground: #ffffff; /* white */
+    
+    /* Temperature Gradient Colors */
+    --color-temp-cold: #1890ff; /* blue-500 */
+    --color-temp-moderate: #faad14; /* yellow-500 */
+    --color-temp-hot: #ff4d4f; /* red-500 */
+    
+    /* Shadow Variables */
+    --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.05);
+    --shadow-md: 0 2px 8px rgba(0, 0, 0, 0.1);
+    --shadow-lg: 0 4px 16px rgba(0, 0, 0, 0.15);
+  }
+
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground font-body;
+    font-feature-settings: "rlig" 1, "calt" 1;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-heading;
+  }
+
+  .font-data {
+    font-family: 'JetBrains Mono', monospace;
+  }
+}
+
+@layer components {
+  .shadow-elevation-1 {
+    box-shadow: var(--shadow-sm);
+  }
+  
+  .shadow-elevation-2 {
+    box-shadow: var(--shadow-md);
+  }
+  
+  .shadow-elevation-3 {
+    box-shadow: var(--shadow-lg);
+  }
+}
